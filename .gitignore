@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+
+# Config & secrets (never commit real values)
+config.yaml
+.env
+
+# Large model binaries (download separately per README)
+models/*
+!models/.gitkeep
+
+# Playwright
+playwright_profile/
+.cache/ms-playwright/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Logs
+*.log

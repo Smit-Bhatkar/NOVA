@@ -1,0 +1,16 @@
+# Copy this file to config.yaml and fill in your own values.
+# config.yaml is gitignored - never commit it.
+
+ollama_model: "qwen2.5:3b"      # any model you have pulled in Ollama; never hardcoded in code
+
+stt_engine: "vosk"               # "vosk" or "faster-whisper"
+vosk_model_path: "models/vosk-model-small-en-us"
+
+tts_enabled: true
+
+wake_word_enabled: true
+wake_word_model: "models/nova_wake_word.onnx"
+
+spotify_premium: false           # true enables Tier 2 (API search+play); Tier 1 media-key control always works
+
+playwright_user_data_dir: "browser_profile/nova_chrome"   # persistent login profile for Chrome/YouTube/GitHub etc.

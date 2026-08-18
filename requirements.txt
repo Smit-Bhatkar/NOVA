@@ -1,0 +1,27 @@
+# --- Core ---
+pyyaml
+python-dotenv
+
+# --- LLM (Ollama) ---
+ollama
+
+# --- Speech-to-text ---
+vosk
+sounddevice
+numpy
+# faster-whisper        # optional: uncomment if using faster-whisper instead of Vosk
+
+# --- Text-to-speech ---
+pyttsx3
+
+# --- Wake word ---
+openwakeword
+
+# --- Browser / YouTube automation ---
+playwright
+
+# --- Media key simulation (Spotify Tier 1, general media control) ---
+keyboard
+
+# --- Spotify Tier 2 (search + play, Premium only) ---
+spotipy
